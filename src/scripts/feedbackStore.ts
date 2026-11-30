@@ -1,4 +1,4 @@
-import data from '../tools/leaderboard/data/feedbackData.json';
+import data from '../tools/leaderboard/feedbackData.json';
 
 export interface FeedbackItem {
   id: string;
@@ -14,7 +14,7 @@ export interface FeedbackItem {
 // helps your implementation.
 
 export function readAll(): FeedbackItem[] {
-  return data;
+  return data.sort((a, b) => b.votes - a.votes);
 }
 
 export function writeAll(items: FeedbackItem[]): void {

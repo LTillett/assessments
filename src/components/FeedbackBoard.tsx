@@ -38,8 +38,8 @@ export function FeedbackBoard() {
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const newFeedback = createFeedback(title,description)
-    console.log('new feedback: ', newFeedback);
-    // setItems((previousFeedback)=>[...previousFeedback,newFeedback])
+    // console.log('new feedback: ', newFeedback);
+    // setItems([newFeedback, ...items])
     setTitle('')
     setDescription('')
     
