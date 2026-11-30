@@ -1,0 +1,23 @@
+[
+  {
+    "id": "f1a2b3c4-0001-4a2b-8c3d-000000000001",
+    "title": "Dark mode",
+    "description": "Would love a dark theme option.",
+    "votes": 5,
+    "createdAt": "2026-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "f1a2b3c4-0002-4a2b-8c3d-000000000002",
+    "title": "Export to CSV",
+    "description": "Let us export the feedback list as CSV.",
+    "votes": 2,
+    "createdAt": "2026-02-03T14:30:00.000Z"
+  },
+  {
+    "id": "f1a2b3c4-0003-4a2b-8c3d-000000000003",
+    "title": "Keyboard shortcuts",
+    "description": "Add shortcuts for common actions.",
+    "votes": 14,
+    "createdAt": "2026-01-22T11:15:00.000Z"
+  }
+]
